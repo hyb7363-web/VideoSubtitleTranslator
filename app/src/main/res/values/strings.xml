@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">实时字幕翻译</string>
+    <string name="app_title">实时视频字幕翻译</string>
+    <string name="recognize_language">识别语言</string>
+    <string name="recognize_mode">识别方式</string>
+    <string name="mode_offline">离线识别(免费)</string>
+    <string name="mode_online">在线识别(更准)</string>
+    <string name="online_api_key_hint">API Key(Groq / OpenAI 等)</string>
+    <string name="online_base_url_hint">接口地址(OpenAI 兼容)</string>
+    <string name="online_model_hint">模型名,如 whisper-large-v3</string>
+    <string name="online_key_help">免费密钥:console.groq.com 注册即可;国内网络可选 siliconflow.cn(接口地址填 https://api.siliconflow.cn/v1)</string>
+    <string name="online_translate_toggle">在线翻译(免费接口,无需密钥,国内可能需代理)</string>
+    <string name="download_model_en">下载英语模型</string>
+    <string name="download_model_ja">下载日语模型</string>
+    <string name="download_model_cn">下载中文模型</string>
+    <string name="overlay_switch">悬浮字幕(叠加显示在视频画面上)</string>
+    <string name="start_translation">开始实时翻译</string>
+    <string name="subtitle_history">字幕历史</string>
+    <string name="export_txt">导出TXT</string>
+    <string name="export_srt">导出SRT</string>
+    <string name="clear_history">清空</string>
+    <string name="status_ready">就绪:选择语言和识别方式,然后点击「开始实时翻译」</string>
+    <string name="subtitle_placeholder">字幕将显示在这里</string>
+</resources>

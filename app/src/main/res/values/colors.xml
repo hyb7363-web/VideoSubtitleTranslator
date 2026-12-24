@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_bg">#0F1115</color>
+    <color name="text_primary">#EAEAEA</color>
+    <color name="text_secondary">#9AA3AD</color>
+    <color name="accent">#4F8CFF</color>
+    <color name="preview_bg">#1A1F26</color>
+    <color name="ic_launcher_background">#1E6FEB</color>
+</resources>

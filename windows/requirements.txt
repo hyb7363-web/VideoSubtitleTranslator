@@ -1,0 +1,18 @@
+# Windows 版实时视频字幕翻译 —— 运行依赖
+# 安装:pip install -r requirements.txt
+
+# 离线语音识别(Vosk),与 Android 版同款模型
+vosk>=0.3.45
+
+# WASAPI 回环捕获(抓取系统正在播放的声音),Windows 专用
+PyAudioWPatch>=0.2.12.7
+
+# 音频重采样 / 电平计算
+numpy>=1.24
+
+# 在线语音识别 + 在线翻译
+requests>=2.31
+
+# ---- 可选:完全离线翻译(英/日 → 中) ----
+# 体积较大(每种语言约 100MB),且对 Python 版本有要求,需要时再装
+# argostranslate>=1.9

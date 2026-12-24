@@ -1,0 +1,13 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+.workbuddy/
+.kotlin/
+# 第三方 Vosk 模型文件较大，不纳入仓库
+models/*.zip

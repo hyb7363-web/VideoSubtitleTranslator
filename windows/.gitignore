@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+tests/__pycache__/
+vst/__pycache__/
+crash.log
